@@ -1,0 +1,625 @@
+INFO - 2024-10-28 02:11:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:20:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:20:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:20:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:28:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:28:04 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 14pt;"><strong>Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura</strong> </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-27 14:20:23
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:28:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:28:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:28:26 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:31:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:32:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:33:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:36:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:46:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:46:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:46:04 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:48:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:48:25 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:49:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:49:05 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:49:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:49:36 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:53:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:53:22 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:53:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:53:26 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:53:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:53:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:55:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:55:53 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:55:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:56:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:56:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:56:43 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:56:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:57:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 02:57:48 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 02:57:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 02:59:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 03:00:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 03:02:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 03:02:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 03:03:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 04:53:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 04:53:53 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 10:09:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:09:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:10:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:10:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:10:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-28 10:10:43 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 14pt;"><strong>Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura</strong> </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-27 14:20:23
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-28 10:10:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:10:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:10:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:11:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 10:11:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-10-28 10:23:04 --> ErrorException: Undefined variable $prestasiSiswa
+[Method: GET, Route: prestasiMurid]
+in APPPATH\Views\home\prestasiMurid.php on line 7.
+ 1 APPPATH\Views\home\prestasiMurid.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $prestasiSiswa', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiMurid.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiMurid.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiMurid', [], true)
+ 5 APPPATH\Controllers\Home.php(148): view('home/prestasiMurid', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->prestasiMurid()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 10:25:43 --> ErrorException: Undefined array key "judul"
+[Method: GET, Route: prestasiMurid]
+in APPPATH\Views\home\prestasiMurid.php on line 10.
+ 1 APPPATH\Views\home\prestasiMurid.php(10): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "judul"', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiMurid.php', 10)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiMurid.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiMurid', [], true)
+ 5 APPPATH\Controllers\Home.php(145): view('home/prestasiMurid', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->prestasiMurid()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 10:28:02 --> ErrorException: Undefined array key "konten"
+[Method: GET, Route: prestasiMurid]
+in APPPATH\Views\home\prestasiMurid.php on line 13.
+ 1 APPPATH\Views\home\prestasiMurid.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "konten"', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiMurid.php', 13)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiMurid.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiMurid', [], true)
+ 5 APPPATH\Controllers\Home.php(145): view('home/prestasiMurid', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->prestasiMurid()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-10-28 13:35:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:35:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:35:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:35:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-10-28 13:43:52 --> ErrorException: Undefined variable $prestasiSiswa
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\prestasiSiswa.php on line 7.
+ 1 APPPATH\Views\home\prestasiSiswa.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $prestasiSiswa', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiSiswa.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiSiswa.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiSiswa', [], true)
+ 5 APPPATH\Controllers\siswaController.php(140): view('home/prestasiSiswa', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 13:44:11 --> ErrorException: Undefined variable $prestasiSiswa
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\prestasiSiswa.php on line 7.
+ 1 APPPATH\Views\home\prestasiSiswa.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $prestasiSiswa', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiSiswa.php', 7)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\prestasiSiswa.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiSiswa', [], true)
+ 5 APPPATH\Controllers\siswaController.php(140): view('home/prestasiSiswa', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 13:44:51 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\prestasiSiswa.php on line 10.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiSiswa', [], true)
+ 4 APPPATH\Controllers\siswaController.php(140): view('home/prestasiSiswa', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 13:45:53 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\prestasiSiswa.php on line 10.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/prestasiSiswa', [], true)
+ 4 APPPATH\Controllers\siswaController.php(140): view('home/prestasiSiswa', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 13:47:57 --> ErrorException: Undefined variable $prestasi
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\detailPrestasiSiswa.php on line 5.
+ 1 APPPATH\Views\home\detailPrestasiSiswa.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $prestasi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\detailPrestasiSiswa.php', 5)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\detailPrestasiSiswa.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/detailPrestasiSiswa', [], true)
+ 5 APPPATH\Controllers\siswaController.php(140): view('home/detailPrestasiSiswa', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 13:51:43 --> ErrorException: Undefined array key "tanggal"
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\detailPrestasiSiswa.php on line 6.
+ 1 APPPATH\Views\home\detailPrestasiSiswa.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tanggal"', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\detailPrestasiSiswa.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\detailPrestasiSiswa.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/detailPrestasiSiswa', [], true)
+ 5 APPPATH\Controllers\siswaController.php(140): view('home/detailPrestasiSiswa', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-28 13:51:47 --> ErrorException: Undefined array key "tanggal"
+[Method: GET, Route: prestasiSiswa/detail/4]
+in APPPATH\Views\home\detailPrestasiSiswa.php on line 6.
+ 1 APPPATH\Views\home\detailPrestasiSiswa.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "tanggal"', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\detailPrestasiSiswa.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\detailPrestasiSiswa.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/detailPrestasiSiswa', [], true)
+ 5 APPPATH\Controllers\siswaController.php(140): view('home/detailPrestasiSiswa', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SiswaController->detail('4')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SiswaController))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-10-28 13:55:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:56:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:56:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 13:59:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 14:01:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 14:03:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 14:05:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 14:05:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-28 14:06:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

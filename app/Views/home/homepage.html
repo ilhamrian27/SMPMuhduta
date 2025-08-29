@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="icon" href="<?= base_url('images/favicon.png'); ?>" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.7.2/css/all.min.css"
+        integrity="sha512-3M00D/rn8n+2ZVXBO9Hib0GKNpkm8MSUU/e2VNthDyBYxKWG+BftNYYcuEjXlyrSO637tidzMBXfE7sQm0INUg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <title>SMP Muhammadiyah 2 Kartasura</title>
+    <style>
+        
+        .kegiatan-item {
+    display: block; /* Pastikan item bisa di-klik */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease; /* Transisi halus */
+    text-decoration: none; /* Hilangkan garis bawah pada link */
+}
+
+.kegiatan-item:hover {
+    background-color: #f8f9fa; /* Ubah warna latar belakang saat hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Tambahkan bayangan */
+}
+
+.konten-terbatas {
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Tampilkan hanya 2 baris */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+
+        .carousel-caption {
+            position: absolute;
+            /* Memastikan posisi caption tetap relatif terhadap item carousel */
+            top: 50%;
+            /* Menempatkan caption di tengah vertikal */
+            left: 50%;
+            /* Menempatkan caption di tengah horizontal */
+            transform: translate(-50%, -50%);
+            /* Menggeser caption agar benar-benar di tengah */
+        }
+
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            /* Efek bayangan teks */
+            color: white;
+            /* Warna teks */
+            font-size: 45px;
+            /* Ukuran font lebih besar, sesuaikan sesuai kebutuhan */
+            text-align: center;
+            /* Menyelaraskan teks di tengah */
+            font-weight: bold;
+            /* Menambahkan ketebalan font untuk membuatnya lebih menonjol */
+        }
+
+        .navbar {
+            border: none !important;
+            box-shadow: none !important;
+        }
+
+        .btn-outline-light {
+            color: white;
+            border-color: white;
+        }
+
+
+
+
+        /* Hover untuk link */
+        a {
+            color: #007bff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #0056b3;
+            text-decoration: underline;
+        }
+
+        /* Tombol dengan hover */
+        .btn-primary {
+            background-color: #007bff;
+            border: none;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #0056b3;
+            transform: scale(1.05);
+        }
+
+        /* Animasi untuk ikon media sosial */
+        .btn-icon {
+            background-color: #343a40;
+            color: white;
+            border-radius: 50%;
+            padding: 10px;
+            width: 40px;
+            /* Atur lebar tombol */
+            height: 40px;
+            /* Atur tinggi tombol */
+            display: inline-flex;
+            /* Agar konten di dalam tombol fleksibel */
+            align-items: center;
+            /* Ikon ditengah vertikal */
+            justify-content: center;
+            /* Ikon ditengah horizontal */
+            font-size: 18px;
+            /* Atur ukuran ikon */
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        .btn-icon:hover {
+            background-color: #007bff;
+            transform: scale(1.1);
+        }
+
+        /* Card dengan animasi hover */
+        .card {
+            border: none;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Responsivitas */
+        @media (max-width: 768px) {
+            .container {
+                padding: 15px;
+            }
+
+            .card img {
+                height: 200px;
+                object-fit: cover;
+            }
+        }
+
+        .sticky-navbar {
+            position: -webkit-sticky;
+            /* Safari */
+            position: sticky;
+            top: 0;
+            z-index: 1020;
+            /* agar navbar selalu berada di atas elemen lainnya */
+        }
+    </style>
+</head>
+
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="<?= site_url('home'); ?>"><img src="<?= base_url('images/logo.png'); ?>"
+                    height="60" alt="NaevaScool" /></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link text-light active" aria-current="page"
+                            href="<?= site_url('home'); ?>">Home</a></li>
+                    <li class="nav-item"><a class="nav-link text-light" href="<?= site_url('ppdb'); ?>">PPDB</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link  text-light dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Tentang Kami</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="<?= site_url('about'); ?>">Profil Sekolah</a></li>
+                            <li><a class="dropdown-item" href="<?= site_url('guru'); ?>">Tenaga Pendidik</a></li>
+                            <li><a class="dropdown-item" href="<?= site_url('visi'); ?>">Visi Misi</a></li>
+                            <li><a class="dropdown-item" href="<?= site_url('ekstrakulikuler'); ?>">Ekstrakurikuler</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link  text-light dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">Blog</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="<?= site_url('activities'); ?>">Kegiatan Sekolah</a></li>
+                            <li><a class="dropdown-item" href="<?= site_url('news'); ?>">Berita</a></li>
+                            <li><a class="dropdown-item" href="<?= site_url('prestasiSiswa'); ?>">Prestasi Anak</a></li>
+                            <li><a class="dropdown-item" href="<?= site_url('prestasiGuru'); ?>">Prestasi Guru</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-light" href="<?= site_url('contact'); ?>">Kontak
+                            Kami</a></li>
+                </ul>
+                <form action="<?= base_url('Home/search') ?>" method="get" class="d-flex">
+                    <input class="form-control me-2" type="search" name="keyword" placeholder="Search"
+                        aria-label="Search">
+                    <button class="btn btn-outline-secondary" type="submit">
+                        <i class="fa-solid fa-magnifying-glass text-white"></i>
+                    </button>
+                </form>
+
+
+            </div>
+        </div>
+    </nav>
+    <div id="carouselDekstop" class="carousel slide d-none d-lg-block" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselDekstop" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselDekstop" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselDekstop" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/bg-edukasi-45.jpg" class="d-block w-100"
+                    alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-shadow">Selamat datang di website resmi SMP Muhammadiyah 2 Kartasura</h5>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/bg-edukasi-76.jpg" class="d-block w-100"
+                    alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-shadow">Selamat datang di website resmi SMP Muhammadiyah 2 Kartasura</h5>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/bg-edukasi-86.jpg" class="d-block w-100"
+                    alt="...">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5 class="text-shadow">Selamat datang di website resmi SMP Muhammadiyah 2 Kartasura</h5>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselDekstop" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselDekstop" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <div id="carouselMobile" class="carousel slide d-lg-none" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselMobile" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselMobile" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselMobile" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/img-edukasi-64.jpg" class="d-block w-100"
+                    alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/img-edukasi-5-4.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/img-edukasi-57.jpg" class="d-block w-100"
+                    alt="...">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselMobile" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselMobile" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <div class="container py-5">
+        <div class="row py-3">
+            <div class="col-lg-7 mb-4">
+                <h1>SMP Muhammadiyah 2 Kartasura</h1>
+                <h4>Menjadi Sekolah yang Menyenangkan dan Berkualitas</h4>
+                <p>Di SMP Muhammadiyah 2 Kartasura, kami berkomitmen untuk menyediakan pendidikan yang berkualitas dan
+                    lingkungan yang mendukung perkembangan siswa. Kami percaya bahwa setiap anak memiliki potensi
+                    untuk menjadi yang terbaik.</p>
+                <p>Dengan fasilitas yang memadai dan tenaga pengajar yang berpengalaman, kami siap membantu siswa
+                    mencapai cita-cita mereka.</p>
+                <p>
+                    <a href="<?= site_url('ppdb'); ?>" class="btn btn-dark">Info PPDB</a>
+                    <a href="<?= site_url('about'); ?>" class="btn btn-outline-dark">Profil Sekolah</a>
+
+                </p>
+            </div>
+            <div class="col-lg-5 mb-4">
+                <img src="<?= base_url('images/sekolah/fotosekolah.jpg') ?>" class="d-block w-100 rounded" alt="...">
+            </div>
+        </div>
+    </div>
+    <div class="container pb-5">
+        <div class="row">
+            <div class="col-lg-3 col-md-6 mb-3 mb-lg-4">
+                <div class="bg-light text-dark border text-center p-3 p-xl-4 rounded">
+                    <div class="pb-3"><i class="fas fa-trophy fa-3x"></i></div>
+                    <div class="h5 text-uppercase pb-2">Berprestasi</div>
+                    <div>
+                        SMP Muhammadiyah 2 Kartasura memiliki siswa-siswi yang berprestasi di berbagai bidang akademik
+                        maupun non-akademik. Setiap tahun, siswa-siswa kami meraih penghargaan dalam olimpiade sains,
+                        seni, olahraga, dan kompetisi lainnya baik di tingkat lokal maupun nasional.
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3 mb-lg-4">
+                <div class="bg-light text-dark border text-center p-3 p-xl-4 rounded">
+                    <div class="pb-3"><i class="fas fa-award fa-3x"></i></div>
+                    <div class="h5 text-uppercase pb-2">Terakreditasi B</div>
+                    <div>
+                        SMP Muhammadiyah 2 Kartasura telah terakreditasi B berdasarkan SK Nomor 1347/BAN-SM/SK/2021.
+                        Akreditasi ini diberikan pada tahun 2021 dan berlaku hingga tahun 2026. Ini menunjukkan komitmen
+                        kami dalam menjaga mutu pendidikan yang berkualitas untuk seluruh siswa.
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-3 mb-lg-4">
+                <div class="bg-light text-dark border text-center p-3 p-xl-4 rounded">
+                    <div class="pb-3"><i class="fas fa-microscope fa-3x"></i></div>
+                    <div class="h5 text-uppercase pb-2">Modern</div>
+                    <div>
+                        Fasilitas di SMP Muhammadiyah 2 Kartasura selalu mengikuti perkembangan zaman. Laboratorium
+                        dengan teknologi terbaru dan perangkat belajar interaktif membuat siswa belajar dengan
+                        menyenangkan dan efektif. Kami berusaha memberikan yang terbaik untuk pendidikan mereka.
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-6 mb-3 mb-lg-4">
+                <div class="bg-light text-dark border text-center p-3 p-xl-4 rounded">
+                    <div class="pb-3"><i class="fas fa-shapes fa-3x"></i></div>
+                    <div class="h5 text-uppercase pb-2">Ekstrakurikuler</div>
+                    <div>
+                        Berbagai kegiatan ekstrakurikuler disediakan bagi siswa, seperti Pramuka, futsal, pencak silat,
+                        seni musik, hingga klub sains. Melalui kegiatan ini, siswa dapat mengembangkan bakat dan minat
+                        mereka di luar akademik, serta membentuk karakter dan keterampilan sosial yang baik.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container pb-5">
+        <div class="row pb-3 align-items-top">
+            <div class="col-xxl-5 col-lg-6 mb-3 mb-lg-4">
+                <div class="bg-dark text-white p-3 rounded">
+                    <div class="h5 text-uppercase pb-2">Gallery Sekolah</div>
+                    <div id="carouselGallery" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/img-edukasi-64.jpg"
+                                    class="d-block w-100 rounded" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/img-edukasi-5-4.jpg"
+                                    class="d-block w-100 rounded" alt="...">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://naevaschool.naevaweb.my.id/userfiles/uploads/img-edukasi-57.jpg"
+                                    class="d-block w-100 rounded" alt="...">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#carouselGallery"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#carouselGallery"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xxl-7 col-lg-6 mb-3 mb-lg-4">
+                <div class="h5 text-uppercase">Artikel & Kegiatan Sekolah</div>
+            
+                <?php if (!empty($kegiatan)) : ?>
+                    <?php foreach ($kegiatan as $kegiatanItem) : ?>
+                        <a href="<?= base_url('activities/detail/' . $kegiatanItem['id']) ?>" class="text-decoration-none text-dark kegiatan-item">
+                            <div class="d-flex py-3 border-bottom">
+                                <div class="me-3 me-lg-4">
+                                    <img src="<?= base_url('uploads/kegiatan/' . $kegiatanItem['gambar']) ?>" class="rounded" alt="..." width="60" height="60">
+                                </div>
+                                <div>
+                                    <div>
+                                        <?php if (isset($kegiatanItem['slug'])) : ?>
+                                            <a href="<?= site_url('activities/' . $kegiatanItem['slug']) ?>" class="text-decoration-none text-dark">
+                                                <?= esc($kegiatanItem['title']) ?>
+                                            </a>
+                                        <?php else : ?>
+                                            <span class="text-dark card-text konten-terbatas" style="font-weight: normal !important;"><?= esc($kegiatanItem['judul']) ?></span>
+                                        <?php endif; ?>
+                                    </div>
+                                    <div class="small konten-terbatas" style="font-weight: normal !important;"><?= $kegiatanItem['konten'] ?></div>
+                                </div>
+                            </div>
+                        </a>
+                    <?php endforeach; ?>
+                <?php else : ?>
+                    <div class="small text-secondary">Tidak ada kegiatan yang ditemukan.</div>
+                <?php endif; ?>
+            
+                <div class="pt-3">
+                    <a class="btn btn-dark btn-sm" href="<?= site_url('activities'); ?>">Selengkapnya</a>
+                </div>
+            </div>  
+        </div>
+    </div>
+    <div class="py-4">
+        <div class="container text-center" style="background: linear-gradient(135deg, #4caf50, #81c784); color: white; padding: 3rem; border-radius: 12px;">
+            <h2 class="mb-3" style="font-weight: 600; font-size: 1.8rem; letter-spacing: 1px;">Segera Mendaftar!</h2>
+            <p style="font-size: 1rem; max-width: 600px; margin: 0 auto;">Penerimaan Peserta Didik Baru (PPDB) SMP Muhammadiyah 2 Kartasura Tahun Ajaran Baru</p>
+            <div class="pt-3">
+                <a href="<?= site_url('ppdb'); ?>" class="btn btn-light text-success px-4 py-2" style="font-weight: 500; border: none; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);">
+                    Info Lebih Lanjut
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mb-4">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.0880779060954!2d110.77290808521524!3d-7.565375972978031!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a144c01a36c7b%3A0x679ba4d355a97924!2sSMP%20Muhammadiyah%202%20Kartasura!5e0!3m2!1sen!2sid!4v1729077775884!5m2!1sen!2sid"
+                        width="600" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <h2 class="section-title">Hubungi Kami</h2>
+                    <p>Bila ada pertanyaan jangan ragu untuk menghubungi kami</p>
+                    <div class="d-flex mb-2">
+                        <div class="me-3"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>Jl. Dukuh No.12, Dusun II, Makamhaji, Kec. Kartasura, Kabupaten Sukoharjo, Jawa Tengah
+                            57161</div>
+                    </div>
+                    <div class="d-flex mb-2">
+                        <div class="me-3"><i class="fab fa-whatsapp"></i></div>
+                        <div>082135640678</div>
+                    </div>
+
+                    <div class="pt-3">
+                        <a href="#" class="btn btn-icon btn-dark me-2"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/smp_muhduta?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                            class="btn btn-icon btn-dark me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="http://www.youtube.com/@smpmuhammadiyah2kartasura597"
+                            class="btn btn-icon btn-dark me-2"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-dark text-white py-3">
+        <div class="container pt-4">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 mb-3">
+                    <div class="h5">Tentang Kami</div>
+                    <div>
+                        SMP Muhammadiyah 2 Kartasura merupakan lembaga pendidikan yang berkomitmen untuk memberikan
+                        pendidikan berkualitas bagi generasi muda.
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-3">
+                    <div class="h5">Halaman</div>
+                    <ul class="list-unstyled">
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">PPDB</a></li>
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">Tentang Kami</a></li>
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">Kontak Kami</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-3">
+                    <div class="h5">Update</div>
+                    <ul class="list-unstyled">
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">Kegiatan Sekolah</a></li>
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">Kegiatan Wali Murid</a>
+                        </li>
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">Pengumuman</a></li>
+                        <li class="pb-1"><a href="#" class="text-white text-decoration-none">Update Prestasi</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="bg-dark text-white py-3 border-top border-secondary">
+        <div class="container">
+            <div class="d-lg-flex justify-content-between">
+                <div class="mb-2 mb-lg-0">Copyright &copy; 2024 SMP Muhammadiyah 2 Kartasura</div>
+
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script>
+        <?php if (session()->getFlashdata('error')): ?>
+        Swal.fire({
+            title: "Hasil Pencarian Tidak Ditemukan",
+            text: "<?= session()->getFlashdata('error'); ?>",
+            icon: "error", // Anda bisa menggunakan 'error', 'warning', 'info', 'success'
+            background: '#f8d7da', // Warna latar belakang yang lebih menarik
+            color: '#721c24', // Warna teks
+            confirmButtonColor: '#d33', // Warna tombol konfirmasi
+            showConfirmButton: true, 
+            confirmButtonText: 'Coba Lagi',
+            timer: 3000, // Timer selama 3 detik
+            timerProgressBar: true, 
+            willClose: () => {
+                console.log('SweetAlert ditutup');
+            },
+            customClass: {
+                popup: 'animated fadeInDown', // Animasi SweetAlert muncul
+                title: 'animated bounceInDown', // Animasi judul
+                text: 'animated fadeIn', // Animasi teks
+            }
+        });
+        <?php endif; ?>
+    </script>
+    
+</body>
+
+</html>

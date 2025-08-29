@@ -1,0 +1,84 @@
+INFO - 2024-10-30 11:16:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:16:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:16:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:16:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:26:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-10-30 11:26:26 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p><span style="font-size: 12pt;">
+</span><p style="text-align: justify;"><span style="font-size: 12pt;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</span></p><span style="font-size: 12pt;">
+</span><p style="text-align: justify;"><span style="font-size: 12pt;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</span></p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-29 13:17:10
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-10-30 11:26:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:26:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:26:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:27:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:30:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:30:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:30:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:30:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:31:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 11:31:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 12:13:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 12:13:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:57:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:57:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:57:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:57:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:57:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:58:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 21:59:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:46:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:46:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:47:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:47:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:47:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:47:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:47:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:47:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:48:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:48:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:49:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:54:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:54:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:54:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:55:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:55:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:55:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:55:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:56:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:56:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:56:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:56:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:56:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:56:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:57:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:57:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-30 22:57:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

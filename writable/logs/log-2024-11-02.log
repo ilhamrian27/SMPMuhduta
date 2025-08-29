@@ -1,0 +1,3738 @@
+CRITICAL - 2024-11-02 01:48:58 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 27.
+ 1 APPPATH\Views\home\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:50:00 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 27.
+ 1 APPPATH\Views\home\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:50:02 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 27.
+ 1 APPPATH\Views\home\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:50:04 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 27.
+ 1 APPPATH\Views\home\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:50:04 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 27.
+ 1 APPPATH\Views\home\index.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:52:08 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:52:09 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:52:10 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:52:11 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:04 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:05 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:06 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:06 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:07 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:07 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:07 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:53:07 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:56:36 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:56:37 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 01:56:51 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:08:39 --> ErrorException: Undefined variable $keyword
+[Method: GET, Route: ppdb]
+in APPPATH\Views\home\index.php on line 19.
+ 1 APPPATH\Views\home\index.php(19): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $keyword', 'C:\\laragon\\www\\webci\\app\\Views\\home\\index.php', 19)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\laragon\\www\\webci\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('home/index', [], true)
+ 5 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/ppdb', [], true)
+ 6 APPPATH\Controllers\Home.php(87): view('home/ppdb', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->ppdb()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-02 02:19:37 --> mysqli_sql_exception: Unknown column 'title' in 'where clause' in C:\laragon\www\webci\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\laragon\www\webci\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\webci\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\webci\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\webci\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webci\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webci\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\webci\app\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\webci\system\CodeIgniter.php(933): App\Controllers\Home->search()
+#8 C:\laragon\www\webci\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webci\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webci\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webci\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webci\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-11-02 02:19:37 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'where clause'
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:19:37 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%gizi%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%gizi%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:19:37 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%gizi%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%gizi%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%gizi%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-02 02:19:54 --> mysqli_sql_exception: Unknown column 'title' in 'where clause' in C:\laragon\www\webci\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\laragon\www\webci\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\webci\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\webci\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\webci\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webci\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webci\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\webci\app\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\webci\system\CodeIgniter.php(933): App\Controllers\Home->search()
+#8 C:\laragon\www\webci\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webci\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webci\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webci\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webci\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-11-02 02:19:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'where clause'
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:19:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:19:54 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-02 02:23:40 --> mysqli_sql_exception: Unknown column 'title' in 'where clause' in C:\laragon\www\webci\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\laragon\www\webci\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\webci\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\webci\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\webci\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webci\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webci\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\webci\app\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\webci\system\CodeIgniter.php(933): App\Controllers\Home->search()
+#8 C:\laragon\www\webci\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webci\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webci\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webci\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webci\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-11-02 02:23:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'where clause'
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:23:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'title' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:23:40 --> [Caused by] mysqli_sql_exception: Unknown column 'title' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `berita`
+WHERE `title` LIKE \'%kegiatan%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `berita`
+WHERE `title` LIKE :title: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(162): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2024-11-02 02:25:39 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+CRITICAL - 2024-11-02 02:25:39 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "home/search_results.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('home/search_results.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/search_results', [], true)
+ 3 APPPATH\Controllers\Home.php(190): view('home/search_results', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2024-11-02 02:26:18 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+CRITICAL - 2024-11-02 02:26:18 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "template/index.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('template/index.php')
+ 2 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('template/index', [], true)
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/search_results', [], true)
+ 4 APPPATH\Controllers\Home.php(190): view('home/search_results', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2024-11-02 02:26:46 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+DEBUG - 2024-11-02 02:26:53 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+DEBUG - 2024-11-02 02:33:35 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:33:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:33:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:33:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:35:21 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:35:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:35:24 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:35:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:35:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:35:36 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:35:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:46:09 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:46:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:46:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:46:43 --> Hasil Pencarian untuk Keyword "tes": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [judul] => tes
+                    [tanggal] => 2024-10-31
+                    [konten] => <p>tes1233</p>
+                    [gambar] => 20241031_20230606_203537.png
+                    [created_at] => 2024-10-31 04:04:35
+                    [updated_at] => 2024-10-31 04:04:35
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => tes
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:46:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:48:16 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:48:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:48:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:48:51 --> Hasil Pencarian untuk Keyword "tes": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [judul] => tes
+                    [tanggal] => 2024-10-31
+                    [konten] => <p>tes1233</p>
+                    [gambar] => 20241031_20230606_203537.png
+                    [created_at] => 2024-10-31 04:04:35
+                    [updated_at] => 2024-10-31 04:04:35
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => tes
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:48:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:49:02 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:49:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:49:24 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:49:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:49:36 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:49:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:49:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:53:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-11-02 02:53:35 --> mysqli_sql_exception: Unknown column 'isi' in 'where clause' in C:\laragon\www\webci\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\laragon\www\webci\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\webci\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\webci\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\webci\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webci\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webci\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\webci\app\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\webci\system\CodeIgniter.php(933): App\Controllers\Home->search()
+#8 C:\laragon\www\webci\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webci\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webci\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webci\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webci\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-11-02 02:53:35 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'isi' in 'where clause'
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:53:35 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'isi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%asessment%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%asessment%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:53:35 --> [Caused by] mysqli_sql_exception: Unknown column 'isi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%asessment%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%asessment%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%asessment%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-02 02:54:21 --> mysqli_sql_exception: Unknown column 'isi' in 'where clause' in C:\laragon\www\webci\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\laragon\www\webci\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\webci\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\webci\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\webci\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webci\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webci\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\webci\app\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\webci\system\CodeIgniter.php(933): App\Controllers\Home->search()
+#8 C:\laragon\www\webci\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webci\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webci\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webci\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webci\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-11-02 02:54:21 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'isi' in 'where clause'
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:54:21 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'isi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%tes%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%tes%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:54:21 --> [Caused by] mysqli_sql_exception: Unknown column 'isi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%tes%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%tes%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%tes%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2024-11-02 02:54:32 --> Hasil Pencarian untuk Keyword "asessment": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [judul] => Asessment Nasional Berbasis Komputer
+                    [tanggal] => 2024-10-18
+                    [konten] => <div style="text-align: justify;"><span style="background-color: var(--bs-modal-bg); font-size: var(--bs-body-font-size); font-weight: var(--bs-body-font-weight); text-align: var(--bs-body-text-align);">Selamat kepada siswa-siswi SMP Muhammadiyah 2 Kartasura yang akan menempuh Assessment Nasional Berbasis Komputer! Ini adalah momen penting dalam perjalanan pendidikan kalian, dan kami percaya bahwa setiap dari kalian telah mempersiapkan diri dengan baik untuk menghadapi tantangan ini. Ingatlah, ujian ini bukan hanya sekadar penilaian, tetapi juga kesempatan untuk menunjukkan seberapa jauh kalian telah belajar dan berkembang. Tunjukkan kemampuan terbaikmu, tetap tenang, dan percayalah pada diri sendiri.
+
+Saat menjalani ujian, ingatlah untuk menjaga fokus dan tetap optimis. Setiap soal yang kalian kerjakan adalah peluang untuk memperlihatkan semua usaha dan kerja keras yang telah kalian lakukan selama ini. Jangan ragu untuk mengambil waktu sejenak untuk bernafas dan merenungkan setiap pertanyaan sebelum menjawabnya. Keberanian dan ketekunan kalian adalah kunci untuk meraih hasil yang memuaskan. 
+
+Kami yakin kalian bisa memberikan yang terbaik dan meraih hasil yang membanggakan. Ingat, proses belajar tidak berhenti di sini; ini adalah langkah menuju masa depan yang lebih cerah. Teruslah berusaha dan jangan pernah berhenti belajar. Kami semua mendukung kalian dan mendoakan agar sukses selalu menyertai setiap langkahmu. Selamat berjuang!</span></div>
+                    [gambar] => 1729297952_e64f8601d4d6d3b6b832.png
+                    [created_at] => 2024-10-18 11:07:11
+                    [updated_at] => 2024-10-27 22:43:52
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => asessment
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:54:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:54:36 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:54:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:54:49 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:54:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:55:00 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:55:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:55:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2024-11-02 02:55:40 --> mysqli_sql_exception: Unknown column 'isi' in 'where clause' in C:\laragon\www\webci\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\laragon\www\webci\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\laragon\www\webci\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\laragon\www\webci\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\laragon\www\webci\system\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\laragon\www\webci\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\laragon\www\webci\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\laragon\www\webci\app\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+#7 C:\laragon\www\webci\system\CodeIgniter.php(933): App\Controllers\Home->search()
+#8 C:\laragon\www\webci\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\laragon\www\webci\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\laragon\www\webci\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#11 C:\laragon\www\webci\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\laragon\www\webci\public\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 {main}
+CRITICAL - 2024-11-02 02:55:40 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'isi' in 'where clause'
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:55:40 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'isi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%ppdb%\' ESCAPE \'!\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%ppdb%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 02:55:40 --> [Caused by] mysqli_sql_exception: Unknown column 'isi' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%ppdb%\' ESCAPE \'!\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%ppdb%\' ESCAPE \'!\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE \'%ppdb%\' ESCAPE \'!\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1644): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `visi_misi`
+WHERE `isi` LIKE :isi: ESCAPE \'!\'', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(181): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 9 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2024-11-02 02:56:39 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => PPDB 2025
+                    [tanggal] => 2024-10-03
+                    [konten] => <ol><li style="text-align: justify;"><span style="font-size: 18px;">Registrasi online melalui website resmi ini dengan cara klik daftar dan isi lengkap formulir pendaftarannya.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Unggah dokumen yang diperlukan (Kartu Keluarga, NISN, dan KIP/KIS/KPS(jika punya)  ).
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Verifikasi dokumen oleh panitia.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Pengumuman hasil seleksi.
+
+Daftar ulang bagi yang diterima.</span></li></ol>
+                    [gambar] => 1729294898_f2eaab797e398e44beec.png
+                    [link] => https://bit.ly/PPDBSMPMUHDUTA
+                    [created_at] => 2024-10-18 12:44:03
+                    [updated_at] => 2024-10-31 01:50:52
+                    [deleted_at] => 
+                )
+
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [ekstrakulikuler] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:56:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:56:45 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [ekstrakulikuler] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:56:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:56:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:57:53 --> Hasil Pencarian untuk Keyword "activities": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [ekstrakulikuler] => Array
+        (
+        )
+
+    [keyword] => activities
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:57:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:57:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:58:04 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => PPDB 2025
+                    [tanggal] => 2024-10-03
+                    [konten] => <ol><li style="text-align: justify;"><span style="font-size: 18px;">Registrasi online melalui website resmi ini dengan cara klik daftar dan isi lengkap formulir pendaftarannya.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Unggah dokumen yang diperlukan (Kartu Keluarga, NISN, dan KIP/KIS/KPS(jika punya)  ).
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Verifikasi dokumen oleh panitia.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Pengumuman hasil seleksi.
+
+Daftar ulang bagi yang diterima.</span></li></ol>
+                    [gambar] => 1729294898_f2eaab797e398e44beec.png
+                    [link] => https://bit.ly/PPDBSMPMUHDUTA
+                    [created_at] => 2024-10-18 12:44:03
+                    [updated_at] => 2024-10-31 01:50:52
+                    [deleted_at] => 
+                )
+
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [ekstrakulikuler] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:58:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:58:18 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [ekstrakulikuler] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:58:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 02:58:31 --> Hasil Pencarian untuk Keyword "visi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [ekstrakulikuler] => Array
+        (
+        )
+
+    [keyword] => visi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 02:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 02:58:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:00:36 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => PPDB 2025
+                    [tanggal] => 2024-10-03
+                    [konten] => <ol><li style="text-align: justify;"><span style="font-size: 18px;">Registrasi online melalui website resmi ini dengan cara klik daftar dan isi lengkap formulir pendaftarannya.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Unggah dokumen yang diperlukan (Kartu Keluarga, NISN, dan KIP/KIS/KPS(jika punya)  ).
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Verifikasi dokumen oleh panitia.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Pengumuman hasil seleksi.
+
+Daftar ulang bagi yang diterima.</span></li></ol>
+                    [gambar] => 1729294898_f2eaab797e398e44beec.png
+                    [link] => https://bit.ly/PPDBSMPMUHDUTA
+                    [created_at] => 2024-10-18 12:44:03
+                    [updated_at] => 2024-10-31 01:50:52
+                    [deleted_at] => 
+                )
+
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:00:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:00:40 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:00:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:00:46 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:00:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:00:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:00:52 --> Hasil Pencarian untuk Keyword "news": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => news
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:00:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:00:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:01:36 --> Hasil Pencarian untuk Keyword "tes": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [judul] => tes
+                    [tanggal] => 2024-10-31
+                    [konten] => <p>tes1233</p>
+                    [gambar] => 20241031_20230606_203537.png
+                    [created_at] => 2024-10-31 04:04:35
+                    [updated_at] => 2024-10-31 04:04:35
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => tes
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:01:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:02:06 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:02:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:02:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:04:38 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:04:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:04:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:07:45 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:07:49 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:07:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:07:55 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:07:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:08:04 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:08:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:08:20 --> Hasil Pencarian untuk Keyword "asessment": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 5
+                    [judul] => Asessment Nasional Berbasis Komputer
+                    [tanggal] => 2024-10-18
+                    [konten] => <div style="text-align: justify;"><span style="background-color: var(--bs-modal-bg); font-size: var(--bs-body-font-size); font-weight: var(--bs-body-font-weight); text-align: var(--bs-body-text-align);">Selamat kepada siswa-siswi SMP Muhammadiyah 2 Kartasura yang akan menempuh Assessment Nasional Berbasis Komputer! Ini adalah momen penting dalam perjalanan pendidikan kalian, dan kami percaya bahwa setiap dari kalian telah mempersiapkan diri dengan baik untuk menghadapi tantangan ini. Ingatlah, ujian ini bukan hanya sekadar penilaian, tetapi juga kesempatan untuk menunjukkan seberapa jauh kalian telah belajar dan berkembang. Tunjukkan kemampuan terbaikmu, tetap tenang, dan percayalah pada diri sendiri.
+
+Saat menjalani ujian, ingatlah untuk menjaga fokus dan tetap optimis. Setiap soal yang kalian kerjakan adalah peluang untuk memperlihatkan semua usaha dan kerja keras yang telah kalian lakukan selama ini. Jangan ragu untuk mengambil waktu sejenak untuk bernafas dan merenungkan setiap pertanyaan sebelum menjawabnya. Keberanian dan ketekunan kalian adalah kunci untuk meraih hasil yang memuaskan. 
+
+Kami yakin kalian bisa memberikan yang terbaik dan meraih hasil yang membanggakan. Ingat, proses belajar tidak berhenti di sini; ini adalah langkah menuju masa depan yang lebih cerah. Teruslah berusaha dan jangan pernah berhenti belajar. Kami semua mendukung kalian dan mendoakan agar sukses selalu menyertai setiap langkahmu. Selamat berjuang!</span></div>
+                    [gambar] => 1729297952_e64f8601d4d6d3b6b832.png
+                    [created_at] => 2024-10-18 11:07:11
+                    [updated_at] => 2024-10-27 22:43:52
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => asessment
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:08:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:08:24 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:08:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:09:16 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => PPDB 2025
+                    [tanggal] => 2024-10-03
+                    [konten] => <ol><li style="text-align: justify;"><span style="font-size: 18px;">Registrasi online melalui website resmi ini dengan cara klik daftar dan isi lengkap formulir pendaftarannya.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Unggah dokumen yang diperlukan (Kartu Keluarga, NISN, dan KIP/KIS/KPS(jika punya)  ).
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Verifikasi dokumen oleh panitia.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Pengumuman hasil seleksi.
+
+Daftar ulang bagi yang diterima.</span></li></ol>
+                    [gambar] => 1729294898_f2eaab797e398e44beec.png
+                    [link] => https://bit.ly/PPDBSMPMUHDUTA
+                    [created_at] => 2024-10-18 12:44:03
+                    [updated_at] => 2024-10-31 01:50:52
+                    [deleted_at] => 
+                )
+
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:09:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:09:24 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:09:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:09:59 --> Hasil Pencarian untuk Keyword "visi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => visi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:09:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:10:03 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => PPDB 2025
+                    [tanggal] => 2024-10-03
+                    [konten] => <ol><li style="text-align: justify;"><span style="font-size: 18px;">Registrasi online melalui website resmi ini dengan cara klik daftar dan isi lengkap formulir pendaftarannya.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Unggah dokumen yang diperlukan (Kartu Keluarga, NISN, dan KIP/KIS/KPS(jika punya)  ).
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Verifikasi dokumen oleh panitia.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Pengumuman hasil seleksi.
+
+Daftar ulang bagi yang diterima.</span></li></ol>
+                    [gambar] => 1729294898_f2eaab797e398e44beec.png
+                    [link] => https://bit.ly/PPDBSMPMUHDUTA
+                    [created_at] => 2024-10-18 12:44:03
+                    [updated_at] => 2024-10-31 01:50:52
+                    [deleted_at] => 
+                )
+
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:10:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:10:09 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:10:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:10:41 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:10:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:13:38 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:13:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:16:31 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:16:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:18:06 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:18:06 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:19:52 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:19:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:19:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:21:03 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:21:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:21:08 --> Hasil Pencarian untuk Keyword "gizi": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => gizi
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:21:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:21:12 --> Hasil Pencarian untuk Keyword "tes": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [judul] => tes
+                    [tanggal] => 2024-10-31
+                    [konten] => <p>tes1233</p>
+                    [gambar] => 20241031_20230606_203537.png
+                    [created_at] => 2024-10-31 04:04:35
+                    [updated_at] => 2024-10-31 04:04:35
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => tes
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:21:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:21:23 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:21:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:21:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:21:35 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:21:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:28:11 --> Hasil Pencarian untuk Keyword "kegiatan": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 4
+                    [judul] => Aksi Gizi Di Sekolah
+                    [tanggal] => 2024-10-18
+                    [konten] => <p style="text-align: justify;">Kegiatan Aksi Gizi di SMP Muhammadiyah 2 Kartasura merupakan sebuah inisiatif yang bertujuan untuk meningkatkan kesadaran siswa mengenai pentingnya pola makan sehat dan gizi seimbang. Dalam kegiatan ini, siswa diberikan informasi dan edukasi tentang berbagai macam makanan bergizi yang dapat mendukung pertumbuhan dan perkembangan mereka.</p>
+<p style="text-align: justify;">Melalui presentasi dan diskusi interaktif, siswa diajak untuk memahami dampak positif dari asupan gizi yang baik terhadap kesehatan dan performa akademis mereka. Sebagai bagian dari kegiatan Aksi Gizi, sekolah juga menyelenggarakan berbagai kegiatan praktis, seperti penyuluhan tentang cara memilih makanan sehat, memasak bersama, dan menciptakan menu sehat untuk sehari-hari. Selain itu, siswa juga diajak untuk berpartisipasi dalam kegiatan penanaman sayuran di kebun sekolah, sehingga mereka dapat belajar tentang proses pertanian dan pentingnya konsumsi sayur-sayuran segar. Dengan cara ini, siswa diharapkan dapat lebih menghargai makanan yang bergizi serta mengembangkan kebiasaan sehat yang berkelanjutan. Kegiatan ini tidak hanya memberikan pengetahuan, tetapi juga mendorong siswa untuk berinteraksi dan bekerja sama dalam kelompok. Dengan melibatkan orang tua dan masyarakat sekitar, SMP Muhammadiyah 2 Kartasura ingin menciptakan lingkungan yang mendukung pola hidup sehat. Melalui Aksi Gizi, diharapkan siswa tidak hanya menjadi lebih sadar akan kesehatan, tetapi juga mampu menerapkan pengetahuan yang didapat dalam kehidupan sehari-hari. Dengan demikian, kegiatan ini menjadi salah satu langkah penting dalam membentuk generasi yang sehat dan cerdas.</p>
+                    [gambar] => 1729298124_2f4abcd41d097a388ba3.png
+                    [created_at] => 2024-10-18 11:00:37
+                    [updated_at] => 2024-10-27 22:43:33
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => kegiatan
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:28:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:28:28 --> Hasil Pencarian untuk Keyword "berita": Array
+(
+    [berita] => Array
+        (
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => berita
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:28:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:28:35 --> Hasil Pencarian untuk Keyword "ppdb": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => PPDB 2025
+                    [tanggal] => 2024-10-03
+                    [konten] => <ol><li style="text-align: justify;"><span style="font-size: 18px;">Registrasi online melalui website resmi ini dengan cara klik daftar dan isi lengkap formulir pendaftarannya.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Unggah dokumen yang diperlukan (Kartu Keluarga, NISN, dan KIP/KIS/KPS(jika punya)  ).
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Verifikasi dokumen oleh panitia.
+</span></li><li style="text-align: justify;"><span style="font-size: 18px;">
+Pengumuman hasil seleksi.
+
+Daftar ulang bagi yang diterima.</span></li></ol>
+                    [gambar] => 1729294898_f2eaab797e398e44beec.png
+                    [link] => https://bit.ly/PPDBSMPMUHDUTA
+                    [created_at] => 2024-10-18 12:44:03
+                    [updated_at] => 2024-10-31 01:50:52
+                    [deleted_at] => 
+                )
+
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => ppdb
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:28:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:28:53 --> Hasil Pencarian untuk Keyword "beasiswa": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => beasiswa
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:28:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:29:04 --> Hasil Pencarian untuk Keyword "beasiswa lazizmu": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => beasiswa lazizmu
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:29:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:36:03 --> Hasil Pencarian untuk Keyword "beasiswa lazizmu": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => beasiswa lazizmu
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:36:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:36:13 --> Hasil Pencarian untuk Keyword "beasiswa lazizmu": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => beasiswa lazizmu
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:36:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:38:19 --> Hasil Pencarian untuk Keyword "lazizmu": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => lazizmu
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:38:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:39:20 --> Hasil Pencarian untuk Keyword "beasiswa": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 1
+                    [judul] => Beasiswa Lazizmu
+                    [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+                    [gambar] => 1729296567_1fa492199b136800e074.png
+                    [created_at] => 2024-10-18 10:29:17
+                    [updated_at] => 2024-10-28 02:28:26
+                )
+
+            [1] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => beasiswa
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:39:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:39:25 --> Hasil Pencarian untuk Keyword "tes": Array
+(
+    [berita] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 2
+                    [judul] => tes
+                    [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+                    [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+                    [created_at] => 2024-10-23 09:58:23
+                    [updated_at] => 2024-10-27 13:45:30
+                )
+
+        )
+
+    [kegiatan] => Array
+        (
+            [0] => Array
+                (
+                    [id] => 7
+                    [judul] => tes
+                    [tanggal] => 2024-10-31
+                    [konten] => <p>tes1233</p>
+                    [gambar] => 20241031_20230606_203537.png
+                    [created_at] => 2024-10-31 04:04:35
+                    [updated_at] => 2024-10-31 04:04:35
+                )
+
+        )
+
+    [pegawai] => Array
+        (
+        )
+
+    [siswa] => Array
+        (
+        )
+
+    [guru] => Array
+        (
+        )
+
+    [ppdb] => Array
+        (
+        )
+
+    [visiMisi] => Array
+        (
+        )
+
+    [keyword] => tes
+    [activePage] => home
+)
+
+INFO - 2024-11-02 03:39:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-11-02 03:48:46 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "home/search_results.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('home/search_results.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/search_results', [], true)
+ 3 APPPATH\Controllers\Home.php(312): view('home/search_results', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 03:49:10 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/home.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/home.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('/home', [], true)
+ 3 APPPATH\Controllers\Home.php(312): view('/home', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 03:49:11 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/home.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/home.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('/home', [], true)
+ 3 APPPATH\Controllers\Home.php(312): view('/home', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 03:49:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/home.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/home.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('/home', [], true)
+ 3 APPPATH\Controllers\Home.php(312): view('/home', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 03:49:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/home.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/home.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('/home', [], true)
+ 3 APPPATH\Controllers\Home.php(312): view('/home', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 03:49:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/home.php"
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/home.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('/home', [], true)
+ 3 APPPATH\Controllers\Home.php(312): view('/home', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-11-02 03:50:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:51:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:51:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:52:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:54:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 03:54:46 --> Keyword untuk pencarian kegiatan: 
+INFO - 2024-11-02 03:54:50 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:54:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:55:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:55:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 03:55:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:13:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:14:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:19:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:19:36 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:19:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:19:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:20:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:20:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:22:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:22:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-11-02 04:25:29 --> TypeError: CodeIgniter\Database\BaseBuilder::like(): Argument #2 ($match) must be of type string, null given, called in C:\laragon\www\webci\system\Model.php on line 930
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1003.
+ 1 SYSTEMPATH\Model.php(930): CodeIgniter\Database\BaseBuilder->like('judul', null)
+ 2 APPPATH\Controllers\Home.php(190): CodeIgniter\Model->__call('like', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-02 04:25:56 --> TypeError: CodeIgniter\Database\BaseBuilder::like(): Argument #2 ($match) must be of type string, null given, called in C:\laragon\www\webci\system\Model.php on line 930
+[Method: GET, Route: Home/search]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1003.
+ 1 SYSTEMPATH\Model.php(930): CodeIgniter\Database\BaseBuilder->like('judul', null)
+ 2 APPPATH\Controllers\Home.php(190): CodeIgniter\Model->__call('like', [...])
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->search()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-11-02 04:30:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:31:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:31:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:31:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:31:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 04:31:22 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-11-02 04:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:31:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:32:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 04:32:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:03:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:06:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:06:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:06:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:06:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:13:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:13:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:15:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:15:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:15:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:17:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:19:04 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:19:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:19:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:19:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:19:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:21:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:21:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:21:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:21:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:22:58 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:23:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:24:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:24:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:24:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:24:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:25:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:25:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:25:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:25:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:33:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:33:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:33:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2024-11-02 06:33:27 --> Data Berita: Array
+(
+    [0] => Array
+        (
+            [id] => 1
+            [judul] => Beasiswa Lazizmu
+            [konten] => <p><span style="font-size: 12pt;">Beasiswa Penuh bagi Yatim dan Duafa SMP Muhammadiyah 2 Kartasura </span></p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.</p>
+<p style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp;Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia. Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.</p>
+            [gambar] => 1729296567_1fa492199b136800e074.png
+            [created_at] => 2024-10-18 10:29:17
+            [updated_at] => 2024-10-28 02:28:26
+        )
+
+    [1] => Array
+        (
+            [id] => 2
+            [judul] => tes
+            [konten] => Beasiswa Penuh bagi Yatim dan Duafa
+
+SMP Muhammadiyah 2 Kartasura dengan bangga mengumumkan program Beasiswa Penuh bagi siswa-siswi yatim dan duafa. Program ini bertujuan untuk memberikan kesempatan pendidikan yang setara dan berkualitas bagi anak-anak yang kurang beruntung, sehingga mereka dapat meraih cita-cita dan impian mereka tanpa harus terbebani biaya pendidikan. Kami percaya bahwa setiap anak berhak mendapatkan pendidikan yang baik, tanpa memandang latar belakang ekonomi.
+
+Bagi Anda yang merupakan orang tua atau wali dari siswa yatim dan duafa, kami mengundang Anda untuk mendaftarkan putra-putri Anda ke dalam program Beasiswa Penuh ini. Melalui program ini, siswa akan mendapatkan fasilitas pendidikan yang lengkap, mulai dari biaya sekolah, buku pelajaran, hingga kegiatan ekstrakurikuler. Kami berkomitmen untuk memberikan lingkungan belajar yang mendukung perkembangan akademik dan karakter siswa, agar mereka dapat tumbuh menjadi pribadi yang mandiri dan berakhlak mulia.
+
+Untuk mendaftar, silahkan menuju menu PPDB di situs resmi SMP Muhammadiyah 2 Kartasura. Di sana, Anda akan menemukan informasi lengkap mengenai syarat dan prosedur pendaftaran. Jangan lewatkan kesempatan berharga ini untuk memberikan masa depan yang lebih baik bagi anak-anak kita. Bersama-sama, mari kita wujudkan pendidikan yang merata dan berkualitas bagi semua.
+            [gambar] => 1729677503_abc511f41cc27c9bb2c2.png
+            [created_at] => 2024-10-23 09:58:23
+            [updated_at] => 2024-10-27 13:45:30
+        )
+
+)
+
+INFO - 2024-11-02 06:33:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-11-02 06:33:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

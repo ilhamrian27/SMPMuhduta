@@ -1,0 +1,165 @@
+INFO - 2024-10-13 11:27:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-13 11:27:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-10-13 12:23:56 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: admin/visiMisi]
+in APPPATH\Views\admin\visiMisi.php on line 27.
+ 1 APPPATH\Views\admin\visiMisi.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\admin\\visiMisi.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\admin\\visiMisi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/visiMisi', [], true)
+ 5 APPPATH\Controllers\Admin.php(54): view('admin/visiMisi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->visiMisi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 12:23:59 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: admin/visiMisi]
+in APPPATH\Views\admin\visiMisi.php on line 27.
+ 1 APPPATH\Views\admin\visiMisi.php(27): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\admin\\visiMisi.php', 27)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\admin\\visiMisi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/visiMisi', [], true)
+ 5 APPPATH\Controllers\Admin.php(54): view('admin/visiMisi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->visiMisi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+INFO - 2024-10-13 12:33:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-13 12:49:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-13 12:55:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-13 13:04:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2024-10-13 13:04:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2024-10-13 13:24:12 --> Error: Call to a member function first() on null
+[Method: GET, Route: visi]
+in APPPATH\Controllers\Home.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:24:23 --> Error: Call to a member function first() on null
+[Method: GET, Route: visi]
+in APPPATH\Controllers\Home.php on line 71.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:29:03 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(82): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:29:05 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(82): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:32:31 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(86): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:32:34 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(86): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:35:01 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(86): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:35:03 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(86): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:37:07 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(83): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-13 13:37:20 --> ErrorException: Undefined variable $visi_misi
+[Method: GET, Route: visi]
+in APPPATH\Views\home\visi.php on line 14.
+ 1 APPPATH\Views\home\visi.php(14): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi_misi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php', 14)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\home\\visi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/visi', [], true)
+ 5 APPPATH\Controllers\Home.php(83): view('home/visi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->visi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

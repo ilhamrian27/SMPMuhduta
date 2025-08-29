@@ -1,0 +1,103 @@
+CRITICAL - 2024-10-04 06:22:45 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templateAdmin.php"
+[Method: GET, Route: admin/berita]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templateAdmin.php')
+ 2 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('templateAdmin', [], true)
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/berita', [], true)
+ 4 APPPATH\Controllers\Admin.php(16): view('admin/berita', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->berita()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:26:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templateAdmin.php"
+[Method: GET, Route: admin/berita]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templateAdmin.php')
+ 2 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('templateAdmin', [], true)
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/berita', [], true)
+ 4 APPPATH\Controllers\Admin.php(16): view('admin/berita', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->berita()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:26:43 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templateAdmin.php"
+[Method: GET, Route: admin/home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templateAdmin.php')
+ 2 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('templateAdmin', [], true)
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/admin', [], true)
+ 4 APPPATH\Controllers\Admin.php(10): view('admin/admin', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->home()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:26:45 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templateAdmin.php"
+[Method: GET, Route: admin/home]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templateAdmin.php')
+ 2 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('templateAdmin', [], true)
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/admin', [], true)
+ 4 APPPATH\Controllers\Admin.php(10): view('admin/admin', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->home()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:27:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "templateAdmin.php"
+[Method: GET, Route: admin/berita]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('templateAdmin.php')
+ 2 SYSTEMPATH\View\View.php(250): CodeIgniter\View\View->render('templateAdmin', [], true)
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/berita', [], true)
+ 4 APPPATH\Controllers\Admin.php(16): view('admin/berita', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->berita()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:46:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/ppdb_admin.php"
+[Method: GET, Route: admin/ppdbAdmin]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/ppdb_admin.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/ppdb_admin', [], true)
+ 3 APPPATH\Controllers\Admin.php(30): view('admin/ppdb_admin', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->ppdbAdmin()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:48:41 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/upload_pegawai.php"
+[Method: GET, Route: admin/pegawai]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/upload_pegawai.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/upload_pegawai', [], true)
+ 3 APPPATH\Controllers\Admin.php(36): view('admin/upload_pegawai', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->pegawai()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-04 06:51:25 --> ErrorException: Undefined variable $visi
+[Method: GET, Route: admin/visiMisi]
+in APPPATH\Views\admin\visiMisi.php on line 15.
+ 1 APPPATH\Views\admin\visiMisi.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $visi', 'C:\\xampp\\htdocs\\webci\\app\\Views\\admin\\visiMisi.php', 15)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\webci\\app\\Views\\admin\\visiMisi.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/visiMisi', [], true)
+ 5 APPPATH\Controllers\Admin.php(42): view('admin/visiMisi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin->visiMisi()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
